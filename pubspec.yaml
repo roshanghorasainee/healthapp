@@ -1,0 +1,59 @@
+name: healthapp
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'  # Confirm this aligns with your SDK version
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_map: ^5.0.0
+  latlong2: ^0.9.0
+  async: ^2.11.0
+  collection: ^1.18.0
+  http: ^1.2.2
+  fl_chart: ^0.69.0  # Latest version for fl_chart
+  percent_indicator: ^4.2.2
+  url_launcher: ^6.0.20
+  path_provider: ^2.1.5
+
+dev_dependencies:
+  syncfusion_flutter_charts: ^27.2.2
+  flutter_launcher_icons: ^0.10.0
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+ios:
+  developmentTeam: <Your_Development_Team_ID>
+
+
+flutter:
+  uses-material-design: true
+  assets:    
+    - assets/data.txt
+    - assets/newdata.txt
+    - assets/logo.png
+    - assets/logo1.png
+    - assets/logo2.png
+    - assets/avatar.png
+    - assets/avatar1.png
+    - assets/nepalmap.png
+    - assets/HGT.png
+    - assets/WGT.png
+    - assets/BMI.png
+    - assets/SYS.png
+    - assets/DIA.png
+    - assets/BPM.png
+    - assets/nepal.geojson
+    - assets/nepal1.geojson
+    - assets/finaldata.txt
+    - assets/lablogo.png
+    - assets/nyuadlogo.png
+
+flutter_icons:
+  android: true
+  ios: true
+  image_path: "assets/logo1.png"
